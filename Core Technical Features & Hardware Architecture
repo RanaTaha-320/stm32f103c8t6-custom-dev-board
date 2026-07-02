@@ -1,0 +1,21 @@
+Microcontroller Core: Hosts an STM32F103C8T6 MCU in a LQFP-48 package, providing performance speeds up to 72 MHz.
+
+Power Subsystem: Features an onboard AMS1117-3.3V Low Dropout (LDO) linear regulator to smoothly step down 5V USB power (VBUS) to the safe operating +3.3V required by the MCU, complete with bulk electrolytic filtering (22µF capacitors) and a dedicated red Power LED (D1).
+
+Clock Circuitry: Equipped with a dedicated external 16MHz High-Speed External (HSE) crystal oscillator (Y1) and load capacitors (10pF) to give the MCU a stable, high-precision system clock.
+
+Debugging & Programming Headers:
+
+SWD Interface (Serial Wire Debug): A 4-pin header providing direct access to SWCLK and SWDIO for real-time debugging and flashing via an ST-Link.
+
+UART Interface: Dedicated header breakout for serial data transmission/telemetry (TX/RX).
+
+Peripherals & Connectivity:
+
+USB Micro-B Connector (J1): Serves as both a power input source and data path.
+
+I2C Breakout (J4): Features hardware I2C pull-up resistors (1.5kΩ) on the SDA and SCL lines, making it ready to instantly interface with displays (like an OLED) or external sensors.
+
+Boot Configuration Switch: Integrates an SPDT slide switch (SW1) hooked to the BOOT0 pin, allowing effortless switching between Flash run mode and system bootloader mode.
+
+Signal Integrity: Fully optimized decoupling network consisting of multiple 100nF and 10nF ceramic capacitors placed closely to the MCU's VDD power pins to suppress high-frequency electrical noise.
